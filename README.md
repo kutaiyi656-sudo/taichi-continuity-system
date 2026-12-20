@@ -1,6 +1,6 @@
 # Taichi Continuity System
 
-ARC-AGI-3 public game G50T was completed across all 7 levels with a total score of 100.0.
+ARC-AGI-3 public game G50T was completed across all 7 levels. The game score was 100.0; the competition-mode card score was 4.00% because only 1 of 25 public games was played.
 
 Official competition-mode scorecard: https://arcprize.org/scorecards/d77a82bc-9753-4a5d-8d7d-f18c01c6b657
 
