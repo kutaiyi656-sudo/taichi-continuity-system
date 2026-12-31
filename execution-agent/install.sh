@@ -49,7 +49,9 @@ $DOMAIN {
 }
 CADDY
 
+rm -f /etc/systemd/system/ssh.socket.d/override.conf /etc/ssh/sshd_config.d/99-miggy.conf
 systemctl daemon-reload
+systemctl restart ssh.socket || true
 systemctl enable --now execution-agent
 systemctl restart caddy
 sleep 2
